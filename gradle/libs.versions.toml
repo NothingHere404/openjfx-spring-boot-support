@@ -1,0 +1,18 @@
+[versions]
+springDepMgr = "1.1.7"
+spring = "3.4.4"
+javamodularity = "1.8.15"
+javafxplugin = "0.1.0"
+javafx = "21"
+kotlin = "2.1.20"
+beryxJlink = "3.1.1"
+
+[libraries]
+
+[plugins]
+spring-boot = { id = "org.springframework.boot", version.ref = "spring" }
+spring-dep-mgr = { id = "io.spring.dependency-management", version.ref = "springDepMgr" }
+javamodularity = { id = "org.javamodularity.moduleplugin", version.ref = "javamodularity" }
+openjfx = { id = "org.openjfx.javafxplugin", version.ref = "javafxplugin" }
+kotlin = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+beryx-jlink = { id = "org.beryx.jlink", version.ref = "beryxJlink" }
