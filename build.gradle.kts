@@ -10,6 +10,9 @@ plugins {
     alias(libs.plugins.openjfx)
 }
 
+group = "io.gitee.n__n"
+version = "1.0.0"
+
 javafx {
     version = libs.versions.javafx.get()
     modules = listOf("javafx.controls")
