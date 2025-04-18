@@ -38,45 +38,8 @@
 - Spring Boot 3.4.4 或更高版本
 
 ### 示例代码
-```java
-// 添加单独启动类,在jdk中不包含JavaFx模块时需要使用独立启动类启动程序
-public class HelloLauncher {
-    public static void main(String[] args) {
-        Application.launch(HelloApplication.class, args);
-    }
-}
 
-//
-@MapperScan("io.gitee.nn.jfxdemo.mapper")
-@SpringBootApplication
-public class HelloApplication extends MvvmSpringBootJfxApplication {
-    @Override
-    public void startMvvmfx(@NotNull Stage primaryStage, @NotNull ConfigurableApplicationContext context) {
-        Scene scene = new Scene(new StackPane());
-
-        primaryStage.setScene(scene);
-        primaryStage.setTitle("app.name");
-        primaryStage.setResizable(true);
-        primaryStage.setOnCloseRequest(event -> Platform.exit());
-
-        Platform.runLater(() -> {
-            primaryStage.show();
-            primaryStage.requestFocus();
-        });
-    }
-
-    @Override
-    public void errorAction(@NotNull Throwable throwable) {
-        // 重写此方法，自定义错误处理程序
-    }
-
-    @Override
-    public @NotNull Scene splashScene() {
-        // 重写次方法提供自定义SplashScreen
-        return new Scene(new StackPane(new Text("123456")));
-    }
-}
-```
+参见示例项目[openjfx-spring-boot-support-demo](https://gitee.com/n__n/openjfx-spring-boot-support-demo)
 
 
 ## 从源码构建
