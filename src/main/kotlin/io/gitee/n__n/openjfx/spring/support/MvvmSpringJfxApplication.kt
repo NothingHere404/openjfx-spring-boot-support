@@ -47,7 +47,7 @@ abstract class MvvmSpringJfxApplication : SpringJfxApplication(), MvvmfxApplicat
     final override fun startMvvmfx(primaryStage: Stage) {
     }
 
-    fun initMvvmfx(context: ConfigurableApplicationContext) {
+    open fun initMvvmfx(context: ConfigurableApplicationContext) {
     }
 
     abstract fun startMvvmfx(primaryStage: Stage, context: ConfigurableApplicationContext)

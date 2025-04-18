@@ -11,7 +11,7 @@ plugins {
 }
 
 group = "io.gitee.n__n"
-version = "1.0.3"
+version = "1.0.4"
 
 javafx {
     version = libs.versions.javafx.get()
