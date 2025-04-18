@@ -25,9 +25,9 @@ dependencyManagement {
 }
 
 dependencies {
-    implementation(kotlin("stdlib"))
-    implementation("org.jetbrains:annotations")
-    implementation("org.slf4j:slf4j-api")
+    api(kotlin("stdlib"))
+    api("org.jetbrains:annotations")
+    api("org.slf4j:slf4j-api")
 
     compileOnly("org.springframework.boot:spring-boot-starter")
     compileOnly("de.saxsys:mvvmfx:1.8.0")
