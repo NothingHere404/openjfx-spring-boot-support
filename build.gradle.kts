@@ -11,7 +11,7 @@ plugins {
 }
 
 group = "io.gitee.n__n"
-version = "1.0.2"
+version = "1.0.3"
 
 javafx {
     version = libs.versions.javafx.get()
@@ -25,9 +25,9 @@ dependencyManagement {
 }
 
 dependencies {
-    api(kotlin("stdlib"))
-    api("org.jetbrains:annotations")
-    api("org.slf4j:slf4j-api")
+    implementation("org.jetbrains.kotlin:kotlin-stdlib:2.1.20")
+    implementation("org.jetbrains:annotations:13.0")
+    implementation("org.slf4j:slf4j-api:2.0.17")
 
     compileOnly("org.springframework.boot:spring-boot-starter")
     compileOnly("de.saxsys:mvvmfx:1.8.0")
