@@ -24,7 +24,7 @@
 <dependency>
     <groupId>com.gitee.n__n</groupId>
     <artifactId>openjfx-spring-boot-support</artifactId>
-    <version>1.0.0</version>
+    <version>最新版本</version>
 </dependency>
 ```
 
