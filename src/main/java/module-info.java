@@ -1,7 +1,7 @@
 module io.gitee.nn.openjfx.spring.support {
     requires org.slf4j;
     requires kotlin.stdlib;
-    requires annotations;
+    requires org.jetbrains.annotations;
 
     requires static javafx.controls;
     requires static de.saxsys.mvvmfx;

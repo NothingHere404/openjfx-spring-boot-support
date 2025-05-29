@@ -5,7 +5,6 @@ javamodularity = "1.8.15"
 javafxplugin = "0.1.0"
 javafx = "21"
 kotlin = "2.1.20"
-beryxJlink = "3.1.1"
 
 [libraries]
 
@@ -15,4 +14,3 @@ spring-dep-mgr = { id = "io.spring.dependency-management", version.ref = "spring
 javamodularity = { id = "org.javamodularity.moduleplugin", version.ref = "javamodularity" }
 openjfx = { id = "org.openjfx.javafxplugin", version.ref = "javafxplugin" }
 kotlin = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
-beryx-jlink = { id = "org.beryx.jlink", version.ref = "beryxJlink" }
