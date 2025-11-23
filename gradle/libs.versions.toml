@@ -1,15 +1,16 @@
 [versions]
 springDepMgr = "1.1.7"
-spring = "3.4.4"
+spring-boot = "4.0.0"
 javamodularity = "1.8.15"
 javafxplugin = "0.1.0"
-javafx = "21"
-kotlin = "2.1.20"
+javafx = "25"
+kotlin = "2.2.21"
 
 [libraries]
+org-springframework-boot-spring-boot-starter = { module = "org.springframework.boot:spring-boot-starter",version.ref="spring-boot" }
+org-springframework-boot-spring-boot-starter-dependencies = { module = "org.springframework.boot:spring-boot-dependencies",version.ref="spring-boot" }
 
 [plugins]
-spring-boot = { id = "org.springframework.boot", version.ref = "spring" }
 spring-dep-mgr = { id = "io.spring.dependency-management", version.ref = "springDepMgr" }
 javamodularity = { id = "org.javamodularity.moduleplugin", version.ref = "javamodularity" }
 openjfx = { id = "org.openjfx.javafxplugin", version.ref = "javafxplugin" }
