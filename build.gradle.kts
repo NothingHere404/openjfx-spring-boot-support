@@ -13,6 +13,17 @@ plugins {
 group = "io.gitee.n__n"
 version = "4.0.0"
 
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
+
+kotlin{
+    compilerOptions{
+        jvmTarget = JvmTarget.JVM_21
+    }
+}
+
 javafx {
     version = libs.versions.javafx.get()
     modules = listOf("javafx.controls")
@@ -40,14 +51,6 @@ publishing {
             groupId = project.group.toString()
             artifactId = project.name
             version = project.version.toString()
-        }
-    }
-}
-
-tasks {
-    withType<KotlinCompile> {
-        compilerOptions {
-            jvmTarget.set(JvmTarget.JVM_21)
         }
     }
 }
